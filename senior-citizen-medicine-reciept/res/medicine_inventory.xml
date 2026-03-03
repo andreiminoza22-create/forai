@@ -1,0 +1,250 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<Inventory>
+                                        
+    
+    
+    
+    
+    
+    
+    
+    
+    <Medicine barangayId="BR002" id="M003">
+                                                                                
+        
+        
+        
+        
+        
+        
+        
+        
+        <Name>Yahoo</Name>
+                                                                                
+        
+        
+        
+        
+        
+        
+        
+        
+        <GenericName>TheGenericName</GenericName>
+                                                                                
+        
+        
+        
+        
+        
+        
+        
+        
+        <Category>kisspirin</Category>
+                                                                                
+        
+        
+        
+        
+        
+        
+        
+        
+        <Stock>1234</Stock>
+                                                                                
+        
+        
+        
+        
+        
+        
+        
+        
+        <Expiry>2024-11-11</Expiry>
+                                                                            
+    
+    
+    
+    
+    
+    
+    
+    
+    </Medicine>
+                                    
+    
+    
+    
+    
+    
+    
+    
+    
+    <Medicine barangayId="BR006" id="M004">
+                                                                        
+        
+        
+        
+        
+        
+        
+        
+        <Name>brand</Name>
+                                                                        
+        
+        
+        
+        
+        
+        
+        
+        <GenericName>name</GenericName>
+                                                                        
+        
+        
+        
+        
+        
+        
+        
+        <Category>cat</Category>
+                                                                        
+        
+        
+        
+        
+        
+        
+        
+        <Stock>24</Stock>
+                                                                        
+        
+        
+        
+        
+        
+        
+        
+        <Expiry>2023-01-30</Expiry>
+                                                                    
+    
+    
+    
+    
+    
+    
+    
+    </Medicine>
+                                
+    
+    
+    
+    
+    
+    
+    
+    <Medicine barangayId="BR006" id="M005">
+                                                                
+        
+        
+        
+        
+        
+        
+        <Name>Brand</Name>
+                                                                
+        
+        
+        
+        
+        
+        
+        <GenericName>GEn</GenericName>
+                                                                
+        
+        
+        
+        
+        
+        
+        <Category>CAte</Category>
+                                                                
+        
+        
+        
+        
+        
+        
+        <Stock>20</Stock>
+                                                                
+        
+        
+        
+        
+        
+        
+        <Expiry>2026-02-21</Expiry>
+                                                            
+    
+    
+    
+    
+    
+    
+    </Medicine>
+                            
+    
+    
+    
+    
+    
+    
+    <Medicine barangayId="BR006" id="M006">
+                                                        
+        
+        
+        
+        
+        
+        <Name>brend</Name>
+                                                        
+        
+        
+        
+        
+        
+        <GenericName>gan</GenericName>
+                                                        
+        
+        
+        
+        
+        
+        <Category>gory</Category>
+                                                        
+        
+        
+        
+        
+        
+        <Stock>30</Stock>
+                                                        
+        
+        
+        
+        
+        
+        <Expiry>2026-02-19</Expiry>
+                                                    
+    
+    
+    
+    
+    
+    </Medicine>
+                        
+
+
+
+
+
+</Inventory>

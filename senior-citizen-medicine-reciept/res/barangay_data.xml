@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<Barangays>
+  <Barangay id="BR001">
+    <barangayId>BR001</barangayId>
+    <barangayName>Barangay San Antonio</barangayName>
+    <password>admin123</password>
+    <applicationDate>2026-01-15</applicationDate>
+  </Barangay>
+  <Barangay id="BR002">
+    <barangayId>BR002</barangayId>
+    <barangayName>Barangay Poblacion</barangayName>
+    <password>admin123</password>
+    <applicationDate>2026-01-20</applicationDate>
+  </Barangay>
+  <Barangay id="BR003">
+    <barangayId>BR003</barangayId>
+    <barangayName>Barangay Santa Maria</barangayName>
+    <password>temp123</password>
+    <applicationDate>2026-02-10</applicationDate>
+  </Barangay>
+  <Barangay id="BR004">
+    <barangayId>BR004</barangayId>
+    <barangayName>Barangay San Jose</barangayName>
+    <password>temp123</password>
+    <applicationDate>2026-02-15</applicationDate>
+  </Barangay>
+  <Barangay id="BR005">
+    <barangayId>BR005</barangayId>
+    <barangayName>Barangay San Pedro</barangayName>
+    <password>temp123</password>
+    <applicationDate>2026-02-01</applicationDate>
+  </Barangay>
+</Barangays>
